@@ -1,0 +1,16 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798282180250,1757,HTTP Request Defaults,200,OK,Baseline Test 1-1,text,true,,75754,133,1,1,https://jsonplaceholder.typicode.com/,1738,0,1689
+1798282183016,19,GET Retrieve Post,200,OK,Baseline Test 1-1,text,true,,1321,140,1,1,https://jsonplaceholder.typicode.com/posts/1,19,0,0
+1798282184138,348,POST Create post,201,Created,Baseline Test 1-1,text,true,,1119,295,1,1,https://jsonplaceholder.typicode.com/posts,348,0,0
+1798282185502,46,HTTP Request Defaults,200,OK,Baseline Test 1-1,text,true,,75755,133,1,1,https://jsonplaceholder.typicode.com/,22,0,0
+1798282186550,239,GET Retrieve Post,200,OK,Baseline Test 1-1,text,true,,1306,140,1,1,https://jsonplaceholder.typicode.com/posts/2,239,0,0
+1798282187794,228,POST Create post,201,Created,Baseline Test 1-1,text,true,,1123,289,1,1,https://jsonplaceholder.typicode.com/posts,228,0,0
+1798282189026,49,HTTP Request Defaults,200,OK,Baseline Test 1-1,text,true,,75763,133,1,1,https://jsonplaceholder.typicode.com/,41,0,0
+1798282190077,18,GET Retrieve Post,200,OK,Baseline Test 1-1,text,true,,1313,140,1,1,https://jsonplaceholder.typicode.com/posts/3,18,0,0
+1798282191101,963,POST Create post,201,Created,Baseline Test 1-1,text,true,,1119,291,1,1,https://jsonplaceholder.typicode.com/posts,963,0,0
+1798282193067,69,HTTP Request Defaults,200,OK,Baseline Test 1-1,text,true,,75747,133,1,1,https://jsonplaceholder.typicode.com/,49,0,0
+1798282194142,17,GET Retrieve Post,200,OK,Baseline Test 1-1,text,true,,1302,140,1,1,https://jsonplaceholder.typicode.com/posts/4,17,0,0
+1798282195162,690,POST Create post,201,Created,Baseline Test 1-1,text,true,,1119,293,1,1,https://jsonplaceholder.typicode.com/posts,690,0,0
+1798282196855,81,HTTP Request Defaults,200,OK,Baseline Test 1-1,text,true,,75746,133,1,1,https://jsonplaceholder.typicode.com/,46,0,0
+1798282197938,21,GET Retrieve Post,200,OK,Baseline Test 1-1,text,true,,1255,140,1,1,https://jsonplaceholder.typicode.com/posts/5,21,0,0
+1798282198970,569,POST Create post,201,Created,Baseline Test 1-1,text,true,,1121,299,1,1,https://jsonplaceholder.typicode.com/posts,569,0,0
